@@ -9,4 +9,16 @@
 * [codepen](http://codepen.io)
 
 ## Chrome Browser Instructions
+The workflow is based on Chrome and Google Drive. The workflow works for Chromebooks (and Windows).
 
+**Instructions:**
+The video provides instructions to setup the workflow, start a new project and how to use the Web Server.
+* [Video Instructions](https://youtu.be/z-3lsZz0CmU)
+
+**Links to webstore apps:**
+* [Caret - text editor](https://chrome.google.com/webstore/detail/caret/fljalecfjciodhpcledpamjachpmelml)
+* [Web Server for Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb)
+* [Copy Folder](https://chrome.google.com/webstore/detail/copy-folder/kfbicpdhiofpicipfggljdhjokjblnhl)
+
+**Link to prepared p5 template:**
+* [CodeTrainTemplate.zip](https://drive.google.com/open?id=1QnQU6ShRs_plZ_jIuphq8ILmxCZAYcgy)
