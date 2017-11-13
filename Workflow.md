@@ -9,10 +9,10 @@
 * [codepen](http://codepen.io)
 
 ## Chrome Browser Instructions
-
 The workflow is based on Chrome and Google Drive. The workflow works for Chromebooks (and Windows).
 
 **Instructions:**
+
 The video provides instructions to setup the workflow, start a new project and how to use the Web Server.
 * [Video Instructions](https://youtu.be/z-3lsZz0CmU)
 
