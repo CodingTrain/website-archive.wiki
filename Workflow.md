@@ -9,7 +9,7 @@
 * [codepen](http://codepen.io)
 
 ## Chrome Browser Instructions
-The workflow is based on Chrome and Google Drive. The workflow works for Chromebooks (and Windows).
+The workflow is based on Chrome and Google Drive. The workflow works for Chromebooks (and Windows***).
 
 **Instructions:**
 
@@ -23,3 +23,8 @@ The video provides instructions to setup the workflow, start a new project and h
 
 **Link to prepared p5 template:**
 * [CodeTrainTemplate.zip](https://drive.google.com/open?id=1QnQU6ShRs_plZ_jIuphq8ILmxCZAYcgy)
+
+*** For those only working in windows:
+* You don't need Copy Folder
+* You can setup the folder directory with Explorer (e.g. CodeTrain)
+* You can download and unzip the template in the above created directory
