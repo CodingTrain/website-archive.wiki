@@ -24,6 +24,9 @@ The video provides instructions to setup the workflow, start a new project and h
 **Link to prepared p5 template:**
 * [CodeTrainTemplate.zip](https://drive.google.com/open?id=1QnQU6ShRs_plZ_jIuphq8ILmxCZAYcgy)
 
+
+***
+
 *** For those only working in windows:
 * You don't need Copy Folder
 * You can setup the folder directory with Explorer (e.g. CodeTrain)
