@@ -9,6 +9,7 @@
 * [codepen](http://codepen.io)
 
 ## Chrome Browser Instructions
+
 The workflow is based on Chrome and Google Drive. The workflow works for Chromebooks (and Windows).
 
 **Instructions:**
