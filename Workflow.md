@@ -27,7 +27,7 @@ The video provides instructions to setup the workflow, start a new project and h
 
 ***
 
-*** For those only working in windows:
+*** For those only working in Windows:
 * You don't need the Chrome App: Copy Folder
 * You can setup the folder directory with Explorer (e.g. CodeTrain)
 * You can download and unzip the template in the above created directory
