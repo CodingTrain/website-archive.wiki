@@ -81,6 +81,12 @@ Now let's take a closer look at each property:
 | `video_number` | The video's number                                         | `2`                |
 | `date`         | The date this video has been released (copy from YouTube)  | `2017-10-31`       |
 | `video_id`     | YouTube's video id from the URL (`...?v=HZD3wDRaec...`)    | `HZ4D3wDRaec`      |
+| `repository`   | Path to the corresponding code files inside the repository | `/P5JS/p5.js/...`  |
+| `live_example` | Path to a running live example inside the repository       | `/P5JS/p5.js/...`  |
+
+When specifying the repository, the full URL to the code will be build like this: `https://github.com/CodingTrain/Rainbow-Code/tree/master/<video-collection>/<repository>`. Make sure that this property start with a `/` because otherwise the URL won't be built correctly.
+
+If you don't specify a `live_example`, the value of `repository` will be used automatically. To link to another folder containing the live example, just specify the folder the same way as you specified `repository`. It is also possible that there is no live_example even though there is a folder inside the repository containing the code (think Processing sketches). To disable the live example button, just set `live_example: false`.
 
 For coding challenges and streams, the video number may contain a decimal point when the stream/coding challenge is split into multiple parts. Important to know is that this only works if there are a maximum of nine parts. Otherwise, the sorting alogithm fails.
 
