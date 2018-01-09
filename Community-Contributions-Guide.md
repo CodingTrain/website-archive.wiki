@@ -14,6 +14,8 @@ Great! You decided to share your work with the world. To get started, locate the
 
 To show your work to as much of people as possible, don't add your contributions to the streams-collection (even though this is technically possible) as they may navigate to the actual coding challenge/tutorial/etc. directly when searching for content.
 
+If nobody has added the file you were looking for, feel free to add it yourself. Take a look at the [Content Contribution Guide](Content-Contribution-Guide) to learn how.
+
 > **Tip: Easier Navigation**  
 > Use the video numbers given in the title (such as "Tutorial #1.2") to navigate through subfolders.
 
