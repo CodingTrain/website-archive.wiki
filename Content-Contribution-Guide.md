@@ -50,7 +50,7 @@ There is a pretty simple naming convention you should follow. The filename for e
 
 If you take a look inside the `_Tutorials` collection folder, you will already find several subfolders, especially one named `1-p5js-basics` (again, `1` coming from `1.2`). Everything after the first number should be a short title of the series. If you find yourself creating a subfolder of any collection, make sure to provide that as well which should't be that hard.
 
-Next up: the filename! Each file inside a collection starts with the number corresponding to the video's title on YouTube followed by a short title (or less-than-five-words-summary). In our example, the file you would have to create would be called `1.2-p5js-workflow.md`.
+Next up: the filename! Each file inside a collection starts with the number corresponding to the video's title on YouTube followed by a short title (or less-than-five-words-summary). Please use `-` instead of `_` or spaces and remove any special characters like `&`, `#`, `+` and so on. Keep the title in an URL-like style, everything should be lowercase, no "stopwords" (and, or, with, ...), etc. In our example, the file you would have to create would be called `1.2-p5js-workflow.md`.
 
 
 ## What to put inside?
