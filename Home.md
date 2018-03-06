@@ -1,1 +1,1 @@
-Welcome to the Rainbow-Code wiki!
+All aboard!
