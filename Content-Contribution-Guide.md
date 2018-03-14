@@ -20,7 +20,7 @@ For some collections (namely tutorials and courses - this does **not** apply to 
 
 ## What's a series?
 
-A series is just a collection of related videos. There can be two types of them: A series of videod as found in tutorials (the path structure looks like `_Tutorials/<tutorial-name>/<video-name>.md`) or a series of more series which contain videos like you can see in the courses collection (path here is `_Courses/<course-name>/<session-name>/<video-name>.md`).
+A series is just a collection of related videos. There can be two types of them: A series of videos as found in tutorials (the path structure looks like `_Tutorials/<tutorial-name>/<video-name>.md`) or a series of more series which contain videos like you can see in the courses collection (path here is `_Courses/<course-name>/<session-name>/<video-name>.md`).
 
 If you take a look inside a series folder, you will find a file called `index.md`. This file contains meta-information about the series such as:
 
