@@ -47,7 +47,7 @@ After you've installed everything, you should be able to build the site. Just
 run this command:
 
 ```
-$ bundle exec jeykll build
+$ bundle exec jekyll build
 ```
 
 Jekyll should now have created a new folder called `_site` with the finished version of the website inside. In order to view it, point a local webserver to that directory. One way you could do this is jump into the `_site` folder and run this command:
