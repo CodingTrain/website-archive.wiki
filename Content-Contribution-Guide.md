@@ -83,6 +83,7 @@ Now let's take a closer look at each property:
 | `video_id`       | YouTube's video id from the URL (`...?v=HZD3wDRaec...`)    | `HZ4D3wDRaec`      |
 | `repository`     | Path to the corresponding code files inside the repository | `/P5JS/p5.js/...`  |
 | `live_example`   | Path to a running live example inside the repository       | `/P5JS/p5.js/...`  |
+| `web_editor`     | The id of the sketch from the P5 Web Editor                | `HkDVpSvDm`        |
 | `can_contribute` | Indicates wether community versions can be added later     | `true`             |
 
 For coding challenges and streams, the video number may contain a decimal point when the stream/coding challenge is split into multiple parts. Important to know is that this only works if there are a maximum of nine parts. Otherwise, the sorting alogithm fails.
@@ -90,6 +91,8 @@ For coding challenges and streams, the video number may contain a decimal point 
 When specifying the repository, the full URL to the code will be build like this: `https://github.com/CodingTrain/Rainbow-Code/tree/master/<video-collection>/<repository>`. Make sure that this property start with a `/` because otherwise the URL won't be built correctly.
 
 If you don't specify a `live_example`, the value of `repository` will be used automatically. To link to another folder containing the live example, just specify the folder the same way as you specified `repository`. It is also possible that there is no live_example even though there is a folder inside the repository containing the code (think Processing sketches). To disable the live example button, just set `live_example: false`.
+
+If the code was written with the P5 Web Editor, don't specify `repository` or `live_example`. Use the `web_editor` property instead. The link to a running version will then be generated automatically.
 
 If it should be possible to add community versions of this video using the `contributions` property (see the [Community Contributions Guide](Community-Contributions-Guide)), set `can_contribute: true` which is the default for coding challenges so you don't need to explicitly speicfy it here. This is mainly useful for tutorials where it only makes sense for some videos to allow contributions. Streams should never have this option set.
 
