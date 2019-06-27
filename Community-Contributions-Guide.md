@@ -54,6 +54,17 @@ As you can see, someone already made a contribution to this challenge. You can a
   source: "The link to your repository or website containing your version's code"
 ```
 
+Lets say you're contribution can't be run in the browser and you have a youtube video showing what it does. Youtube video direct links won't be accepted by the system, so you have to the video id found in the end of the url to the video. For example
+
+``` yaml
+- title: "Your version's title (choose a nice one!)"
+  author:
+    name: "Your name (will be displayed on the page)"
+    url: "A link to your homepage/codepen/... (where people can find more of your work)"
+  video_id: "the video id to your youtube video"
+  source: "The link to your repository or website containing your version's code"
+```
+
 You don't have to specify all key-value pairs! Only `title`, `author.name` and `url` are **required**! And also don't forget to replace the default values 😉 !
 
 > **Tip: Edit on GitHub**  
