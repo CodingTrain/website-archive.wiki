@@ -1,3 +1,9 @@
+## Here's a video tutorial if you prefer that sort of thing!
+
+[![How to add your contribution](http://i3.ytimg.com/vi/fkIr0inoQ7Y/hqdefault.jpg)](https://youtu.be/fkIr0inoQ7Y)
+
+[How to add your contribution to The Coding Train website](https://youtu.be/fkIr0inoQ7Y)
+
 If you want to add your own version of a coding challenge/tutorial/etc. to this repository, simply add a reference to your repository and/or working example to the corresponding collection file.
 
 You may want to follow these simple steps:
