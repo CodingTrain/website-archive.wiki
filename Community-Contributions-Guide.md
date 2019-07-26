@@ -18,7 +18,7 @@ Great! You decided to share your work with the world. To get started, locate the
 * Tutorials
 * GuestTutorials
 
-To show your work to as much of people as possible, don't add your contributions to the streams-collection (even though this is technically possible) as they may navigate to the actual coding challenge/tutorial/etc. directly when searching for content.
+To show your work to as many people as possible, don't add your contributions to the streams-collection (even though this is technically possible) as they may navigate to the actual coding challenge/tutorial/etc. directly when searching for content.
 
 If nobody has added the file you were looking for, feel free to add it yourself. Take a look at the [Content Contribution Guide](Content-Contribution-Guide) to learn how.
 
@@ -60,7 +60,7 @@ As you can see, someone already made a contribution to this challenge. You can a
   source: "The link to your repository or website containing your version's code"
 ```
 
-Lets say you're contribution can't be run in the browser and you have a youtube video showing what it does. Youtube video direct links won't be accepted by the system, so you have to the video id found in the end of the url to the video. For example
+Lets say you're contribution can't be run in the browser and you have a youtube video showing what it does. Youtube video direct links won't be accepted by the system, so you have to add the video id found in the end of the url as the video_id. For example
 
 ``` yaml
 - title: "Your version's title (choose a nice one!)"
@@ -71,7 +71,7 @@ Lets say you're contribution can't be run in the browser and you have a youtube 
   source: "The link to your repository or website containing your version's code"
 ```
 
-You don't have to specify all key-value pairs! Only `title`, `author.name` and `url` are **required**! And also don't forget to replace the default values 😉 !
+You don't have to specify all key-value pairs! Only `title`, `author.name` and `url` are **required**! Also don't forget to replace the default values 😉 !
 
 > **Tip: Edit on GitHub**  
 > You don't actually have to clone the repository to add your contribution. Simply use the edit button in the top right corner (shaped like a pen).
